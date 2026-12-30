@@ -1,0 +1,10 @@
+.DS_Store
+.env
+.env.local
+.mypy_cache/
+.vscode/
+*.bak
+*.tar.gz
+coverage/
+dist/
+target/
