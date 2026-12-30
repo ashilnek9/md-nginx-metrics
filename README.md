@@ -1,0 +1,1 @@
+Parses a YAML file defining Markdown table endpoints, runs an Nginx reload precheck, and prints deterministically sorted Prometheus metrics.
